@@ -1,0 +1,1 @@
+{"get":"fixtures","parameters":{"league":"128","season":"2024","team":"451","last":"3"},"errors":{"plan":"Free plans do not have access to the Last parameter."},"results":0,"paging":{"current":1,"total":1},"response":[]}

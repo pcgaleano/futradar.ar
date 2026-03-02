@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Font — variable injected by next/font/google on <html> */
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Surface backgrounds */
+  --color-surface:     #f8f9fa;
+  --color-surface-2:   #f1f3f4;
+
+  /* Borders / lines */
+  --color-line:        #e8eaed;
+  --color-line-strong: #dadce0;
+
+  /* Text */
+  --color-ink:         #202124;
+  --color-muted:       #5f6368;
+  --color-subtle:      #80868b;
+
+  /* Brand blue (Google blue) */
+  --color-brand:       #1a73e8;
+  --color-brand-dark:  #1557b0;
+  --color-brand-soft:  #e8f0fe;
+  --color-brand-light: #d2e3fc;
+
+  /* Status — Live */
+  --color-live:        #d93025;
+  --color-live-bg:     #fce8e6;
+
+  /* Status — Win / Draw / Loss */
+  --color-win:         #137333;
+  --color-win-bg:      #e6f4ea;
+  --color-loss:        #c5221f;
+  --color-warn:        #f29900;
+  --color-warn-bg:     #fef7e0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #202124;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reserve space for fixed bottom nav on mobile — avoids content hiding */
+@media (max-width: 1023px) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}

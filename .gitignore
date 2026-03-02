@@ -1,0 +1,29 @@
+# Dependencies
+app/node_modules/
+
+# Next.js build output
+app/.next/
+app/out/
+app/build/
+
+# Secrets — NEVER commit
+app/.env
+app/.env.local
+app/.env*.local
+
+# TypeScript build info
+app/*.tsbuildinfo
+app/next-env.d.ts
+
+# Misc
+.DS_Store
+*.pem
+app/npm-debug.log*
+app/yarn-debug.log*
+app/yarn-error.log*
+
+# PM2 logs (if running locally)
+app/.pm2/
+
+# Google search screenshots / temp files
+google search/
